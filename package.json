@@ -1,0 +1,21 @@
+{
+  "name": "deep-research-agent",
+  "version": "1.0.0",
+  "description": "Autonomous research agent using Agentic AI trend",
+  "main": "deep_research_agent.py",
+  "scripts": {
+    "start": "python3 deep_research_agent.py",
+    "test": "python3 test_agent.py",
+    "research": "python3 deep_research_agent.py"
+  },
+  "keywords": [
+    "ai-agent",
+    "agentic-ai",
+    "research",
+    "automation",
+    "2025-trend"
+  ],
+  "author": "AI Trend Hunter",
+  "license": "MIT",
+  "python": ">=3.8"
+}
